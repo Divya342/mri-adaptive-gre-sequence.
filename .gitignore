@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files (PyCharm)
+.idea/
+
+# Local MRI Outputs (Optional: ignore if you want users to compile their own)
+*.seq
